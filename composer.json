@@ -1,0 +1,17 @@
+{
+    "name": "test/phonebook",
+    "description": "Phone Book Web Application",
+    "type": "project",
+    "require": {
+        "php": ">=8.1",
+      "ext-pdo": "*"
+    },
+    "autoload": {
+        "psr-4": {
+            "App\\": "src/"
+        },
+        "files": [
+            "src/helpers.php"
+        ]
+    }
+}

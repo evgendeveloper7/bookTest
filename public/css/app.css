@@ -1,0 +1,17 @@
+body {
+    background-color: #f8f9fa;
+}
+
+
+.avatar-sm {
+    width: 40px;
+    height: 40px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.avatar-lg {
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+}
